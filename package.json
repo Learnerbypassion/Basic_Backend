@@ -1,0 +1,19 @@
+{
+  "name": "basic_backend",
+  "version": "1.0.0",
+  "description": "25.12.25 date",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Soham Bhattacharya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
